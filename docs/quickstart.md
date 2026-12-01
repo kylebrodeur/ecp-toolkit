@@ -11,7 +11,7 @@ The CLI is not published to a package registry yet. The registry entry
 is DECIDED and PENDING; the route below is the one that works today.
 
 ```bash
-uv tool install --from "git+https://github.com/kylebrodeur/ecp-toolkit@v0.1.0" ecp-toolkit
+uv tool install --from "git+https://github.com/kylebrodeur/ecp-toolkit@v0.1.1" ecp-toolkit
 # or run without installing:
 uv run --project /path/to/ecp-toolkit ecp --help
 ```

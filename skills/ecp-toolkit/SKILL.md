@@ -10,7 +10,7 @@ description: Use when operating a consumer project through the ecp control plane
 plus the fleet-level verbs. Install it with:
 
 ```bash
-uv tool install --from "git+https://github.com/kylebrodeur/ecp-toolkit@v0.1.0" ecp-toolkit
+uv tool install --from "git+https://github.com/kylebrodeur/ecp-toolkit@v0.1.1" ecp-toolkit
 ```
 
 The PyPI entry is DECIDED and PENDING, so the route above is the one
